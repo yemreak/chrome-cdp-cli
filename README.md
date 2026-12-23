@@ -1,6 +1,6 @@
 # @yemreak/chrome-cdp
 
-> **[optionOS](https://optionos.app/)** — Stay in flow. Your agent gets it the first time. <!-- optionos -->
+> **[optionOS](https://optionos.app/)** — Your agent works. You stay in flow. <!-- optionos -->
 
 ## Usage
 
